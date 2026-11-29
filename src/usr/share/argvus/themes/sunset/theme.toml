@@ -5,6 +5,7 @@ id = "sunset"
 name = "Sunset"
 category = "dark"
 wallpaper = "/usr/share/backgrounds/argvus/abstract/dark/sunset-abstract-dark.jxl"
+wallpapers = ["/usr/share/backgrounds/argvus/landscape/dark/sunset-landscape-dark.jxl"]
 
 [name_i18n]
 en-US = "Sunset"

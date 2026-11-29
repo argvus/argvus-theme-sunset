@@ -21,7 +21,8 @@ Official ARGVUS Dark theme, `sunset`, with its Sticky and Spaced variants.
 | Default highlight | `#E2BE8A` |
 | GTK color scheme | `prefer-dark` |
 | Package | `argvus-theme-sunset` |
-| Wallpaper | `/usr/share/backgrounds/argvus/abstract/dark/sunset-abstract-dark.jxl` |
+| Default wallpaper | `/usr/share/backgrounds/argvus/abstract/dark/sunset-abstract-dark.jxl` |
+| Additional wallpaper | `/usr/share/backgrounds/argvus/landscape/dark/sunset-landscape-dark.jxl` |
 
 The values above are the ones declared in
 `src/usr/share/argvus/themes/sunset/theme.toml`, the manifest that the
